@@ -1,6 +1,6 @@
-Growth mindset is the thread that will move through the entire T3 alliance program.  After you teach about it, point it out when you see it in your students.  Gently point out their fixed mindset if you feel they are ready for it.  
+[Growth mindset](https://t3alliance.org/category/growth-mindset/) is the thread that will move through the entire T<sup>3</sup>a alliance program.  After you teach about it, point it out when you see it in your students.  Gently point out their fixed mindset if you feel they are ready for it.  
 
-T3 uses a simple vibrating toothbrush robot (BrushBot) as part of the introduction to Growth Mindset.
+T<sup>3</sup>a uses a simple vibrating toothbrush robot (BrushBot) as part of the introduction to Growth Mindset.
 
 ## Setup Checklist
 - [ ] [BrushBot kits](http://www.easybotics.com/product/brushbotkit-5pack/?v=7516fd43adaa) for each kid - plus spares
